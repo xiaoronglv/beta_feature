@@ -12,7 +12,7 @@ Gem::Specification.new do |spec|
   spec.summary       = %q{Rails feature toggle for trunk based development.}
   spec.description   =  spec.summary 
   spec.homepage      = "https://github.com/helloworld1812/beta_feature"
-  spec.license       = "MIT"
+  spec.license       = "LicenseRef-MITNC-1.0"
 
   # Prevent pushing this gem to RubyGems.org. To allow pushes either set the 'allowed_push_host'
   # to allow pushing to a single host or delete this section to allow pushing to any host.
